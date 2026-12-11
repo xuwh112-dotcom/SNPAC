@@ -1,0 +1,223 @@
+{
+  "counts": {
+    "isic2017_train": 2000,
+    "isic2017_val": 150,
+    "isic2017_test": 600,
+    "ph2": 200,
+    "isic2018_test": 1000
+  },
+  "pairs": {
+    "isic2017_train_vs_isic2017_val": {
+      "id_overlap_n": 0,
+      "id_overlap_sample": [],
+      "sha_overlap_n": 1,
+      "near_dup_n": 1,
+      "near_dups": [
+        {
+          "a": "ISIC_0012970",
+          "b": "ISIC_0012127",
+          "hamming": 0,
+          "mae": 0.0
+        }
+      ]
+    },
+    "isic2017_train_vs_isic2017_test": {
+      "id_overlap_n": 0,
+      "id_overlap_sample": [],
+      "sha_overlap_n": 2,
+      "near_dup_n": 4,
+      "near_dups": [
+        {
+          "a": "ISIC_0012887",
+          "b": "ISIC_0012989",
+          "hamming": 0,
+          "mae": 0.00031
+        },
+        {
+          "a": "ISIC_0013163",
+          "b": "ISIC_0013109",
+          "hamming": 2,
+          "mae": 0.00285
+        },
+        {
+          "a": "ISIC_0012175",
+          "b": "ISIC_0015982",
+          "hamming": 0,
+          "mae": 0.0
+        },
+        {
+          "a": "ISIC_0012271",
+          "b": "ISIC_0016018",
+          "hamming": 0,
+          "mae": 0.0
+        }
+      ]
+    },
+    "isic2017_train_vs_isic2018_test": {
+      "id_overlap_n": 0,
+      "id_overlap_sample": [],
+      "sha_overlap_n": 0,
+      "near_dup_n": 17,
+      "near_dups": [
+        {
+          "a": "ISIC_0009950",
+          "b": "ISIC_0021187",
+          "hamming": 0,
+          "mae": 0.02333
+        },
+        {
+          "a": "ISIC_0011098",
+          "b": "ISIC_0021379",
+          "hamming": 0,
+          "mae": 0.01941
+        },
+        {
+          "a": "ISIC_0010488",
+          "b": "ISIC_0022828",
+          "hamming": 0,
+          "mae": 0.01715
+        },
+        {
+          "a": "ISIC_0000425",
+          "b": "ISIC_0023101",
+          "hamming": 0,
+          "mae": 0.00104
+        },
+        {
+          "a": "ISIC_0010444",
+          "b": "ISIC_0023128",
+          "hamming": 3,
+          "mae": 0.02955
+        },
+        {
+          "a": "ISIC_0000395",
+          "b": "ISIC_0023747",
+          "hamming": 0,
+          "mae": 0.00106
+        },
+        {
+          "a": "ISIC_0000439",
+          "b": "ISIC_0023752",
+          "hamming": 0,
+          "mae": 0.00105
+        },
+        {
+          "a": "ISIC_0009875",
+          "b": "ISIC_0023772",
+          "hamming": 2,
+          "mae": 0.02836
+        },
+        {
+          "a": "ISIC_0000396",
+          "b": "ISIC_0023779",
+          "hamming": 0,
+          "mae": 0.0011
+        },
+        {
+          "a": "ISIC_0000442",
+          "b": "ISIC_0023783",
+          "hamming": 0,
+          "mae": 0.00106
+        },
+        {
+          "a": "ISIC_0000443",
+          "b": "ISIC_0023793",
+          "hamming": 0,
+          "mae": 0.00105
+        },
+        {
+          "a": "ISIC_0000397",
+          "b": "ISIC_0023821",
+          "hamming": 0,
+          "mae": 0.00105
+        },
+        {
+          "a": "ISIC_0010074",
+          "b": "ISIC_0023832",
+          "hamming": 0,
+          "mae": 0.0274
+        },
+        {
+          "a": "ISIC_0009943",
+          "b": "ISIC_0023920",
+          "hamming": 0,
+          "mae": 0.02273
+        },
+        {
+          "a": "ISIC_0011205",
+          "b": "ISIC_0024105",
+          "hamming": 2,
+          "mae": 0.02559
+        },
+        {
+          "a": "ISIC_0000453",
+          "b": "ISIC_0024137",
+          "hamming": 0,
+          "mae": 0.0011
+        },
+        {
+          "a": "ISIC_0001105",
+          "b": "ISIC_0036287",
+          "hamming": 0,
+          "mae": 0.00212
+        }
+      ]
+    },
+    "isic2017_train_vs_ph2": {
+      "id_overlap_n": 0,
+      "id_overlap_sample": [],
+      "sha_overlap_n": 0,
+      "near_dup_n": 0,
+      "near_dups": []
+    },
+    "isic2017_val_vs_isic2017_test": {
+      "id_overlap_n": 0,
+      "id_overlap_sample": [],
+      "sha_overlap_n": 1,
+      "near_dup_n": 1,
+      "near_dups": [
+        {
+          "a": "ISIC_0012221",
+          "b": "ISIC_0016002",
+          "hamming": 0,
+          "mae": 0.0
+        }
+      ]
+    },
+    "isic2017_val_vs_isic2018_test": {
+      "id_overlap_n": 0,
+      "id_overlap_sample": [],
+      "sha_overlap_n": 0,
+      "near_dup_n": 0,
+      "near_dups": []
+    },
+    "isic2017_val_vs_ph2": {
+      "id_overlap_n": 0,
+      "id_overlap_sample": [],
+      "sha_overlap_n": 0,
+      "near_dup_n": 0,
+      "near_dups": []
+    },
+    "isic2017_test_vs_isic2018_test": {
+      "id_overlap_n": 0,
+      "id_overlap_sample": [],
+      "sha_overlap_n": 0,
+      "near_dup_n": 0,
+      "near_dups": []
+    },
+    "isic2017_test_vs_ph2": {
+      "id_overlap_n": 0,
+      "id_overlap_sample": [],
+      "sha_overlap_n": 0,
+      "near_dup_n": 0,
+      "near_dups": []
+    },
+    "isic2018_test_vs_ph2": {
+      "id_overlap_n": 0,
+      "id_overlap_sample": [],
+      "sha_overlap_n": 0,
+      "near_dup_n": 0,
+      "near_dups": []
+    }
+  }
+}
